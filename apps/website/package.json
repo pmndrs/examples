@@ -171,6 +171,7 @@
     "@example/soft-shadows": "workspace:*",
     "@example/space-game": "workspace:*",
     "@example/sparks-and-effects": "workspace:*",
+    "@example/spherical-word-cloud": "workspace:*",
     "@example/spline-glass-shapes": "workspace:*",
     "@example/sport-hall": "workspace:*",
     "@example/spotlight-shadows": "workspace:*",

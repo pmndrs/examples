@@ -549,6 +549,9 @@ importers:
       '@example/sparks-and-effects':
         specifier: workspace:*
         version: link:../../examples/sparks-and-effects
+      '@example/spherical-word-cloud':
+        specifier: workspace:*
+        version: link:../../examples/spherical-word-cloud
       '@example/spline-glass-shapes':
         specifier: workspace:*
         version: link:../../examples/spline-glass-shapes
@@ -7465,6 +7468,46 @@ importers:
       postprocessing:
         specifier: 6.39.5
         version: 6.39.5(three@0.186.1)
+      react:
+        specifier: 19.2.9
+        version: 19.2.9
+      react-dom:
+        specifier: 19.2.9
+        version: 19.2.9(react@19.2.9)
+      three:
+        specifier: 0.186.1
+        version: 0.186.1
+    devDependencies:
+      '@types/react':
+        specifier: 19.2.18
+        version: 19.2.18
+      '@types/react-dom':
+        specifier: 19.2.7
+        version: 19.2.7(@types/react@19.2.18)
+      '@types/three':
+        specifier: ^0.186.0
+        version: 0.186.0
+      '@vitejs/plugin-react':
+        specifier: ^6.1.2
+        version: 6.1.2(vite@8.3.4(@types/node@24.19.2)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.0))
+      typescript:
+        specifier: ^7.0.2
+        version: 7.0.2
+      vite:
+        specifier: ^8.3.4
+        version: 8.3.4(@types/node@24.19.2)(esbuild@0.27.7)(jiti@2.7.0)(yaml@2.9.0)
+
+  examples/spherical-word-cloud:
+    dependencies:
+      '@react-three/drei':
+        specifier: 10.7.9
+        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.2.18)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(three@0.186.1))(@types/react@19.2.18)(@types/three@0.186.0)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(three@0.186.1)
+      '@react-three/fiber':
+        specifier: 9.8.2
+        version: 9.8.2(@types/react@19.2.18)(react-dom@19.2.9(react@19.2.9))(react@19.2.9)(three@0.186.1)
+      random-words:
+        specifier: ^2.0.1
+        version: 2.0.1
       react:
         specifier: 19.2.9
         version: 19.2.9
