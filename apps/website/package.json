@@ -187,6 +187,7 @@
     "@example/take-control": "workspace:*",
     "@example/texture": "workspace:*",
     "@example/the-three-graces": "workspace:*",
+    "@example/three-stone-diamond-ring": "workspace:*",
     "@example/threejs-journey-lv-1-fisheye": "workspace:*",
     "@example/threejs-journey-portal": "workspace:*",
     "@example/thunder-clouds": "workspace:*",
