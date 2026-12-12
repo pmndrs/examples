@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/pmndrs.schema.json",
+  "title": "Three-Stone Diamond Ring",
+  "description": "A three-stone ring taken over with gltfjsx: its 65 diamonds are one instanced mesh with a refraction material, on accumulative shadows, with the colours in a Leva panel.",
+  "tags": [
+    "refraction",
+    "instances",
+    "gltf",
+    "soft-shadows",
+    "ambient-occlusion",
+    "bloom"
+  ],
+  "authors": ["Paul Henschel"],
+  "publishedAt": "2024-01-21",
+  "source": "https://codesandbox.io/s/3ywzzx",
+  "libraries": [
+    "@react-three/drei",
+    "@react-three/fiber",
+    "@react-three/postprocessing",
+    "leva"
+  ],
+  "assets": [
+    {
+      "name": "3-stone ring",
+      "files": ["src/3-stone-transformed.glb"],
+      "source": "https://discourse.threejs.org/t/threejs-gltf-meshes-rendering-position-issue/59997",
+      "modified": true,
+      "notes": "Creator and license unknown. Shared by pallab_kole with the three.js forum question this example answers, in https://codesandbox.io/p/sandbox/react-three-marging-issues-j5fqnn. Compressed with gltfjsx --transform."
+    },
+    {
+      "name": "Peppermint Powerplant 2",
+      "creator": "Andreas Mischok",
+      "source": "https://polyhaven.com/a/peppermint_powerplant_2",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "notes": "Loaded at runtime from Poly Haven, not in the repository."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/pmndrs.schema.json",
+  "title": "Spherical Word Cloud",
+  "description": "A spherical word-cloud with even distribution whose words always face the camera.",
+  "tags": ["text", "interaction", "fog"],
+  "authors": ["Paul Henschel"],
+  "source": "https://codesandbox.io/s/yup2o",
+  "libraries": ["@react-three/drei", "@react-three/fiber"],
+  "assets": [
+    {
+      "name": "Inter",
+      "files": ["src/Inter-Bold.woff"],
+      "creator": "Rasmus Andersson",
+      "source": "https://github.com/rsms/inter",
+      "license": "OFL-1.1"
+    }
+  ]
+}
