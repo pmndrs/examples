@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/pmndrs.schema.json",
+  "title": "Billboard Annotations",
+  "description": "Product bottles built from RoundedBox with camera-facing Billboard annotations connected by dashed CatmullRomLine curves, grounded by ContactShadows. Click a bottle or its annotation to select it.",
+  "tags": ["annotations", "configurator", "interaction", "contact-shadows"],
+  "authors": ["Luqman"],
+  "source": "https://github.com/pmndrs/drei/issues/2680",
+  "libraries": ["@react-three/drei", "@react-three/fiber"],
+  "assets": []
+}
