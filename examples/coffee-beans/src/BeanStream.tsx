@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import * as THREE from "three";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
-import { useFrame } from "@react-three/fiber";
+import { useFrame, useThree } from "@react-three/fiber";
 import { CurveModifier, type CurveModifierRef } from "@react-three/drei";
 import { createBeanGeometry, randomBrown } from "./bean";
 
@@ -49,14 +49,16 @@ function createStreamGeometry(length: number) {
 
 export function BeanStream() {
   const flow = useRef<CurveModifierRef>(null);
+  const gl = useThree((state) => state.gl);
 
   useEffect(() => {
     // The curve is stored in a texture. Blend between its pixels, or the beans
-    // snap from one to the next and get jagged edges.
+    // snap from one to the next and get jagged edges. Not every phone can.
+    if (!gl.extensions.has("OES_texture_float_linear")) return;
     const texture = flow.current!.splineTexure; // (sic)
     texture.magFilter = THREE.LinearFilter;
     texture.needsUpdate = true;
-  }, []);
+  }, [gl]);
 
   useFrame((_, delta) => flow.current?.moveAlongCurve(delta * 0.02));
 
