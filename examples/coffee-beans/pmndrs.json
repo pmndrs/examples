@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/pmndrs.schema.json",
+  "title": "Coffee Beans",
+  "description": "Coffee beans scattered over a sphere with Sampler, circled by a stream of beans that CurveModifier bends along a closed curve.",
+  "tags": ["instances", "merging", "animation", "lightformer"],
+  "authors": ["Chinmay Dipke"],
+  "source": "https://github.com/pmndrs/examples/tree/main/examples/coffee-beans",
+  "libraries": ["@react-three/drei", "@react-three/fiber"],
+  "assets": []
+}

@@ -43,6 +43,7 @@
     "@example/chromatic-aberration": "workspace:*",
     "@example/clones": "workspace:*",
     "@example/clouds": "workspace:*",
+    "@example/coffee-beans": "workspace:*",
     "@example/color-average": "workspace:*",
     "@example/color-depth": "workspace:*",
     "@example/color-grading": "workspace:*",
