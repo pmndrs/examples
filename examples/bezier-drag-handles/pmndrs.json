@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/pmndrs.schema.json",
+  "title": "Bezier Drag Handles",
+  "description": "A cubic Bézier curve with four draggable control points. Drei's DragControls moves the handles inside fixed bounds, CubicBezierLine draws the curve, and a single Segments draw call animates de Casteljau's construction sweeping along it.",
+  "tags": ["bezier", "interaction", "controls"],
+  "authors": ["Sina Moradi"],
+  "source": "https://github.com/pmndrs/drei/issues/2680",
+  "libraries": ["@react-three/drei", "@react-three/fiber"],
+  "assets": []
+}

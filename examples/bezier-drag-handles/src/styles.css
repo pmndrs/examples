@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #101018;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  color: #f8f9fa;
+}
+
+.overlay {
+  position: absolute;
+  top: 32px;
+  left: 40px;
+  pointer-events: none;
+}
+
+.overlay h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.overlay p {
+  margin: 6px 0 0;
+  font-size: 0.875rem;
+  opacity: 0.6;
+}
