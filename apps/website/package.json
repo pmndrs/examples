@@ -24,6 +24,7 @@
     "@example/basic-example": "workspace:*",
     "@example/bestservedbold-christmas-baubles": "workspace:*",
     "@example/bezier-curves-and-nodes": "workspace:*",
+    "@example/bezier-drag-handles": "workspace:*",
     "@example/bloom": "workspace:*",
     "@example/bloom-hdr-workflow-gltf": "workspace:*",
     "@example/bouncy-watch": "workspace:*",
